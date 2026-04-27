@@ -8,7 +8,7 @@
 # https://symfony.com/doc/current/best_practices.html#use-parameters-for-application-configuration
 parameters:
     legal_documents:
-        cgv: 'doc/cgv.pdf'
+        cgv: 'docs/cgv.pdf'
 
 services:
     # default configuration for services in *this* file
